@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[hi maven]]>
+    </line>
+    <line>
+      <![CDATA[hi github]]>
+    </line>
+    <line>
+      <![CDATA[hii jenkin]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-12-03T12:30:12 IST" name="Suite" finished-at="2025-12-03T12:30:12 IST" duration-ms="72">
+    <groups>
+    </groups>
+    <test started-at="2025-12-03T12:30:12 IST" name="Test" finished-at="2025-12-03T12:30:12 IST" duration-ms="72">
+      <class name="github.GithubPraccticesTest">
+        <test-method signature="githubPracticesTesr()[pri:0, instance:github.GithubPraccticesTest@79924b]" started-at="2025-12-03T12:30:12 IST" name="githubPracticesTesr" finished-at="2025-12-03T12:30:12 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[hi github]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- githubPracticesTesr -->
+      </class> <!-- github.GithubPraccticesTest -->
+      <class name="maven.MavenPracticesTest">
+        <test-method signature="mavenPracticeTest()[pri:0, instance:maven.MavenPracticesTest@1fa268de]" started-at="2025-12-03T12:30:12 IST" name="mavenPracticeTest" finished-at="2025-12-03T12:30:12 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[hi maven]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- mavenPracticeTest -->
+      </class> <!-- maven.MavenPracticesTest -->
+      <class name="jenkins.JenkinsPracticesTest">
+        <test-method signature="jenkinsPracticeTest()[pri:0, instance:jenkins.JenkinsPracticesTest@7b9a4292]" started-at="2025-12-03T12:30:12 IST" name="jenkinsPracticeTest" finished-at="2025-12-03T12:30:12 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[hii jenkin]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- jenkinsPracticeTest -->
+      </class> <!-- jenkins.JenkinsPracticesTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
